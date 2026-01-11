@@ -1,7 +1,8 @@
 package org.example;
-
+123123123
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello world!");
+
+        MessagePrinter messagePrinter = new MessagePrinter();
     }
 }
